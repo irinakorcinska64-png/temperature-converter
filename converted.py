@@ -22,6 +22,10 @@ def fahrenheit_to_kelvin(fahrenheit):
     """Конвертує Фаренгейт у Кельвін"""
     celsius = fahrenheit_to_celsius(fahrenheit)
     return celsius_to_kelvin(celsius
+<<<<<<< HEAD
+=======
+                
+>>>>>>> 1c3aa69 (Updated converter)
 
 print("=== Конвертер температур ===")
 print("1. Цельсій -> Фаренгейт")
@@ -32,7 +36,11 @@ print("4. Кельвін -> Цельсій")
 choice = input("\nВиберіть операцію (1-4): ")
 
 try:
+<<<<<<< HEAD
     temp = float(input("Введіть температуру: "))
+=======
+    temp = float(input("Введіть температуру: "))      
+>>>>>>> 1c3aa69 (Updated converter)
 
     if choice == '1':
         result = celsius_to_fahrenheit(temp)
@@ -55,3 +63,8 @@ try:
 
 except ValueError:
     print("Помилка: введіть коректне число!")
+<<<<<<< HEAD
+=======
+
+ 
+>>>>>>> 1c3aa69 (Updated converter)
